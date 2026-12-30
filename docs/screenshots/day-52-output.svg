@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="481" viewBox="0 0 980 481"><rect width="980" height="481" rx="10" fill="#0b1020"/><circle cx="22" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="66" cy="20" r="6" fill="#28c840"/><text x="88" y="25" fill="#8b9bb4" font-family="monospace" font-size="13">Day 52 - Qa.Testing.Engineering.Days.51.To.55 - actual test output</text><text x="18" y="58" fill="#d6deeb" font-family="monospace" font-size="13">test_bootstrap_is_deterministic (test_eval_gate.GateTests.test_bootstrap_is_deterministic) ... ok</text>
+<text x="18" y="77" fill="#d6deeb" font-family="monospace" font-size="13">test_clear_improvement_passes (test_eval_gate.GateTests.test_clear_improvement_passes) ... ok</text>
+<text x="18" y="96" fill="#d6deeb" font-family="monospace" font-size="13">test_critical_failure_fails_even_when_overall_improves (test_eval_gate.GateTests.test_critical_failure_fails_e</text>
+<text x="18" y="115" fill="#d6deeb" font-family="monospace" font-size="13">  ven_when_overall_improves) ... ok</text>
+<text x="18" y="134" fill="#d6deeb" font-family="monospace" font-size="13">test_fixed_and_broken_lists_are_exact (test_eval_gate.GateTests.test_fixed_and_broken_lists_are_exact) ... ok</text>
+<text x="18" y="153" fill="#d6deeb" font-family="monospace" font-size="13">test_identical_systems_pass (test_eval_gate.GateTests.test_identical_systems_pass) ... ok</text>
+<text x="18" y="172" fill="#d6deeb" font-family="monospace" font-size="13">test_invalid_input_rejected (test_eval_gate.GateTests.test_invalid_input_rejected) ... ok</text>
+<text x="18" y="191" fill="#d6deeb" font-family="monospace" font-size="13">test_significant_regression_fails (test_eval_gate.GateTests.test_significant_regression_fails) ... ok</text>
+<text x="18" y="210" fill="#d6deeb" font-family="monospace" font-size="13">test_slice_regression_hidden_by_headline_fails (test_eval_gate.GateTests.test_slice_regression_hidden_by_headl</text>
+<text x="18" y="229" fill="#d6deeb" font-family="monospace" font-size="13">  ine_fails) ... ok</text>
+<text x="18" y="248" fill="#d6deeb" font-family="monospace" font-size="13">test_small_noisy_dip_is_insufficient_not_fail (test_eval_gate.GateTests.test_small_noisy_dip_is_insufficient_n</text>
+<text x="18" y="267" fill="#d6deeb" font-family="monospace" font-size="13">  ot_fail) ... ok</text>
+<text x="18" y="286" fill="#d6deeb" font-family="monospace" font-size="13">test_small_slice_reported_not_judged (test_eval_gate.GateTests.test_small_slice_reported_not_judged) ... ok</text>
+<text x="18" y="305" fill="#d6deeb" font-family="monospace" font-size="13">test_too_few_cases_is_insufficient (test_eval_gate.GateTests.test_too_few_cases_is_insufficient) ... ok</text>
+<text x="18" y="324" fill="#d6deeb" font-family="monospace" font-size="13">test_balanced_discordants_not_significant (test_eval_gate.McNemarTests.test_balanced_discordants_not_significa</text>
+<text x="18" y="343" fill="#d6deeb" font-family="monospace" font-size="13">  nt) ... ok</text>
+<text x="18" y="362" fill="#d6deeb" font-family="monospace" font-size="13">test_known_value (test_eval_gate.McNemarTests.test_known_value) ... ok</text>
+<text x="18" y="381" fill="#d6deeb" font-family="monospace" font-size="13">test_lopsided_discordants_significant (test_eval_gate.McNemarTests.test_lopsided_discordants_significant) ... </text>
+<text x="18" y="400" fill="#d6deeb" font-family="monospace" font-size="13">  ok</text>
+<text x="18" y="419" fill="#d6deeb" font-family="monospace" font-size="13">test_no_discordant_pairs_is_p_one (test_eval_gate.McNemarTests.test_no_discordant_pairs_is_p_one) ... ok</text>
+<text x="18" y="438" fill="#d6deeb" font-family="monospace" font-size="13">----------------------------------------------------------------------</text>
+<text x="18" y="457" fill="#d6deeb" font-family="monospace" font-size="13">Ran 15 tests in 1.548s</text>
+<text x="18" y="476" fill="#d6deeb" font-family="monospace" font-size="13">OK</text></svg>
