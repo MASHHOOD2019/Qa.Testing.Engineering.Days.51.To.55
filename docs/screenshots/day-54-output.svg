@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="576" viewBox="0 0 980 576"><rect width="980" height="576" rx="10" fill="#0b1020"/><circle cx="22" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="66" cy="20" r="6" fill="#28c840"/><text x="88" y="25" fill="#8b9bb4" font-family="monospace" font-size="13">Day 54 - Qa.Testing.Engineering.Days.51.To.55 - actual test output</text><text x="18" y="58" fill="#d6deeb" font-family="monospace" font-size="13">$ python3 -m unittest -v</text>
+<text x="18" y="77" fill="#d6deeb" font-family="monospace" font-size="13">test_chi2_identical_is_zero (test_drift_gate.TestCategorical.test_chi2_identical_is_zero) ... ok</text>
+<text x="18" y="96" fill="#d6deeb" font-family="monospace" font-size="13">test_chi2_strong_shift_small_p (test_drift_gate.TestCategorical.test_chi2_strong_shift_small_p) ... ok</text>
+<text x="18" y="115" fill="#d6deeb" font-family="monospace" font-size="13">test_new_category_is_caught (test_drift_gate.TestCategorical.test_new_category_is_caught) ... ok</text>
+<text x="18" y="134" fill="#d6deeb" font-family="monospace" font-size="13">test_tv_hand_computed (test_drift_gate.TestCategorical.test_tv_hand_computed) ... ok</text>
+<text x="18" y="153" fill="#d6deeb" font-family="monospace" font-size="13">test_tv_identical_and_disjoint (test_drift_gate.TestCategorical.test_tv_identical_and_disjoint) ... ok</text>
+<text x="18" y="172" fill="#d6deeb" font-family="monospace" font-size="13">test_identical_dataset_passes (test_drift_gate.TestGate.test_identical_dataset_passes) ... ok</text>
+<text x="18" y="191" fill="#d6deeb" font-family="monospace" font-size="13">test_label_balance_shift_fails (test_drift_gate.TestGate.test_label_balance_shift_fails) ... ok</text>
+<text x="18" y="210" fill="#d6deeb" font-family="monospace" font-size="13">test_missing_rate_shift_fails (test_drift_gate.TestGate.test_missing_rate_shift_fails) ... ok</text>
+<text x="18" y="229" fill="#d6deeb" font-family="monospace" font-size="13">test_moderate_shift_warns_not_fails (test_drift_gate.TestGate.test_moderate_shift_warns_not_fails) ... ok</text>
+<text x="18" y="248" fill="#d6deeb" font-family="monospace" font-size="13">test_nan_counts_as_missing_not_crash (test_drift_gate.TestGate.test_nan_counts_as_missing_not_crash) ... ok</text>
+<text x="18" y="267" fill="#d6deeb" font-family="monospace" font-size="13">test_shifted_numeric_fails_and_names_feature (test_drift_gate.TestGate.test_shifted_numeric_fails_and_names_fe</text>
+<text x="18" y="286" fill="#d6deeb" font-family="monospace" font-size="13">  ature) ... ok</text>
+<text x="18" y="305" fill="#d6deeb" font-family="monospace" font-size="13">test_worst_offenders_sorted_first (test_drift_gate.TestGate.test_worst_offenders_sorted_first) ... ok</text>
+<text x="18" y="324" fill="#d6deeb" font-family="monospace" font-size="13">test_ks_disjoint_samples (test_drift_gate.TestKs.test_ks_disjoint_samples) ... ok</text>
+<text x="18" y="343" fill="#d6deeb" font-family="monospace" font-size="13">test_ks_hand_computed_d (test_drift_gate.TestKs.test_ks_hand_computed_d) ... ok</text>
+<text x="18" y="362" fill="#d6deeb" font-family="monospace" font-size="13">test_ks_identical (test_drift_gate.TestKs.test_ks_identical) ... ok</text>
+<text x="18" y="381" fill="#d6deeb" font-family="monospace" font-size="13">test_psi_empty_bin_is_finite_not_crash (test_drift_gate.TestPsi.test_psi_empty_bin_is_finite_not_crash) ... ok</text>
+<text x="18" y="400" fill="#d6deeb" font-family="monospace" font-size="13">test_psi_hand_computed (test_drift_gate.TestPsi.test_psi_hand_computed) ... ok</text>
+<text x="18" y="419" fill="#d6deeb" font-family="monospace" font-size="13">test_psi_identical_shares_is_zero (test_drift_gate.TestPsi.test_psi_identical_shares_is_zero) ... ok</text>
+<text x="18" y="438" fill="#d6deeb" font-family="monospace" font-size="13">test_psi_numeric_constant_reference (test_drift_gate.TestPsi.test_psi_numeric_constant_reference) ... ok</text>
+<text x="18" y="457" fill="#d6deeb" font-family="monospace" font-size="13">test_psi_numeric_identical_near_zero (test_drift_gate.TestPsi.test_psi_numeric_identical_near_zero) ... ok</text>
+<text x="18" y="476" fill="#d6deeb" font-family="monospace" font-size="13">test_psi_numeric_shifted_mean_is_large (test_drift_gate.TestPsi.test_psi_numeric_shifted_mean_is_large) ... ok</text>
+<text x="18" y="495" fill="#d6deeb" font-family="monospace" font-size="13">test_psi_numeric_tied_quantiles_do_not_crash (test_drift_gate.TestPsi.test_psi_numeric_tied_quantiles_do_not_c</text>
+<text x="18" y="514" fill="#d6deeb" font-family="monospace" font-size="13">  rash) ... ok</text>
+<text x="18" y="533" fill="#d6deeb" font-family="monospace" font-size="13">test_all_missing_feature_raises (test_drift_gate.TestValidation.test_all_missing_feature_raises) ... ok</text>
+<text x="18" y="552" fill="#d6deeb" font-family="monospace" font-size="13">test_bad_thresholds_raise (test_drift_gate.TestValidation.test_bad_thresholds_raise) ... ok</text>
+<text x="18" y="571" fill="#d6deeb" font-family="monospace" font-size="13">test_empty_dataset_raises (test_drift_gate.TestValidation.test_empty_dataset_raises) ... ok</text></svg>
